@@ -1,0 +1,27 @@
+{
+  "format": "openrecord.input-layout",
+  "version": 1,
+  "name": "Gamepad A, sticks at two heights",
+  "width": 9,
+  "height": 6.2,
+  "items": [
+    {"type":"body","x":0,"y":0.95,"w":9,"h":5.25,"code":"pad-a"},
+    {"type":"trigger","x":1.45,"y":0,"w":1.7,"h":0.62,"code":"left","label":"LT"},
+    {"type":"trigger","x":5.85,"y":0,"w":1.7,"h":0.62,"code":"right","label":"RT"},
+    {"type":"pad-button","x":1.25,"y":0.7,"w":2.1,"h":0.5,"code":"l1","label":"LB"},
+    {"type":"pad-button","x":5.65,"y":0.7,"w":2.1,"h":0.5,"code":"r1","label":"RB"},
+    {"type":"stick","x":1.45,"y":1.75,"w":1.5,"h":1.5,"code":"left"},
+    {"type":"stick","x":4.85,"y":3,"w":1.5,"h":1.5,"code":"right"},
+    {"type":"pad-button","x":3.09,"y":2.97,"w":0.52,"h":0.52,"code":"up"},
+    {"type":"pad-button","x":3.09,"y":4.01,"w":0.52,"h":0.52,"code":"down"},
+    {"type":"pad-button","x":2.57,"y":3.49,"w":0.52,"h":0.52,"code":"left"},
+    {"type":"pad-button","x":3.61,"y":3.49,"w":0.52,"h":0.52,"code":"right"},
+    {"type":"pad-button","x":6.38,"y":2.76,"w":0.84,"h":0.84,"code":"south","label":"A","shape":"round"},
+    {"type":"pad-button","x":7.06,"y":2.08,"w":0.84,"h":0.84,"code":"east","label":"B","shape":"round"},
+    {"type":"pad-button","x":5.7,"y":2.08,"w":0.84,"h":0.84,"code":"west","label":"X","shape":"round"},
+    {"type":"pad-button","x":6.38,"y":1.4,"w":0.84,"h":0.84,"code":"north","label":"Y","shape":"round"},
+    {"type":"pad-button","x":3.59,"y":2.24,"w":0.52,"h":0.52,"code":"select","shape":"round"},
+    {"type":"pad-button","x":4.89,"y":2.24,"w":0.52,"h":0.52,"code":"start","shape":"round"},
+    {"type":"pad-button","x":4.16,"y":1.51,"w":0.68,"h":0.68,"code":"guide","shape":"round"}
+  ]
+}
