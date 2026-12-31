@@ -1,0 +1,38 @@
+{
+  "title": "OR Input Overlay",
+  "author": "BuuDevOff",
+  "description": "Shows your keyboard, your mouse and your gamepad in a scene. Your keys are never kept, written or sent.",
+  "local_description": {
+    "fr-FR": "Affiche votre clavier, votre souris et votre manette dans une scène. Vos touches ne sont jamais gardées, écrites ni envoyées."
+  },
+  "logo": "https://github.com/BuuDevOff/openrecord-input-overlay/releases/download/v1.0.0/logo.png",
+  "banner": "https://github.com/BuuDevOff/openrecord-input-overlay/releases/download/v1.0.0/banner.png",
+  "image": [
+    {
+      "url": "https://github.com/BuuDevOff/openrecord-input-overlay/releases/download/v1.0.0/keyboards.png",
+      "alt": "A full AZERTY keyboard and a 60 % QWERTY keyboard, a few keys held. The keys are made up."
+    },
+    {
+      "url": "https://github.com/BuuDevOff/openrecord-input-overlay/releases/download/v1.0.0/gamepads.png",
+      "alt": "Two gamepads, one with sticks at two heights and one with sticks side by side, buttons held and triggers half pulled."
+    },
+    {
+      "url": "https://github.com/BuuDevOff/openrecord-input-overlay/releases/download/v1.0.0/looks.png",
+      "alt": "The gaming keys in the five looks: Night, Key caps, Paper, Outline and colors of the user's."
+    },
+    {
+      "url": "https://github.com/BuuDevOff/openrecord-input-overlay/releases/download/v1.0.0/legends-and-history.png",
+      "alt": "The gaming keys in QWERTY, AZERTY France and AZERTY Belgium, and the history beside the keys and the mouse."
+    }
+  ],
+  "contact": "contact@openrecord.studio",
+  "file": "studio.openrecord.input-overlay-1.0.0.orplugin",
+  "category": "widget",
+  "tags": ["keyboard", "mouse", "gamepad", "gaming", "overlay"],
+  "details": "Add the source to a scene and choose a layout: full keyboard, 60 %, gaming keys, mouse or one of two gamepads. Add it several times to place each one on its own.\n\n- QWERTY, AZERTY France and AZERTY Belgium\n- Clicks, wheel, direction of the mouse, sticks and triggers\n- Five looks, and your colors\n- Layouts of your own from a JSON file\n- A shortcut to hide everything at once\n\nThe plugin keeps only what is held now. It writes no file and sends nothing. A history of what was pressed can be turned on: it has no letters unless you ask for them. Whoever watches a full keyboard can still read what you type live: show the gaming keys, or hide the plugin before you type something private.",
+  "local_details": {
+    "fr-FR": "Ajoutez la source à une scène et choisissez une disposition : clavier complet, 60 %, touches de jeu, souris ou l'une des deux manettes. Ajoutez-la plusieurs fois pour placer chacune où vous voulez.\n\n- QWERTY, AZERTY France et AZERTY Belgique\n- Clics, molette, direction de la souris, sticks et gâchettes\n- Cinq apparences, et vos couleurs\n- Vos propres dispositions depuis un fichier JSON\n- Un raccourci pour tout masquer aussitôt\n\nLe plugin garde seulement ce qui est tenu en ce moment. Il n'écrit aucun fichier et n'envoie rien. Un historique des appuis peut être activé : il n'a pas de lettres, sauf si vous les demandez. Qui regarde un clavier complet peut quand même lire ce que vous tapez en direct : affichez les touches de jeu, ou masquez le plugin avant de taper quelque chose de privé."
+  },
+  "news": "First version.",
+  "local_news": { "fr-FR": "Première version." }
+}
